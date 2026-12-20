@@ -4,9 +4,9 @@
   "description": "Judgement card game",
   "main": "server.js",
   "scripts": {
-    "prestart": "node scripts/ensure-deps.js",
+    "prestart": "node -e \"try{require.resolve('ws')}catch(e){console.log('Installing packages...');require('child_process').execSync('npm install',{stdio:'inherit'})}\"",
     "start": "node server.js",
-    "predev": "node scripts/ensure-deps.js",
+    "predev": "node -e \"try{require.resolve('ws')}catch(e){console.log('Installing packages...');require('child_process').execSync('npm install',{stdio:'inherit'})}\"",
     "dev": "node server.js"
   },
   "keywords": [],
