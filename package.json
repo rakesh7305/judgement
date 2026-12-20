@@ -1,0 +1,21 @@
+{
+  "name": "judgement",
+  "version": "1.0.0",
+  "description": "Judgement card game",
+  "main": "server.js",
+  "scripts": {
+    "prestart": "node -e \"try{require.resolve('ws')}catch(e){console.log('Installing packages...');require('child_process').execSync('npm install',{stdio:'inherit'})}\"",
+    "start": "node server.js",
+    "predev": "node -e \"try{require.resolve('ws')}catch(e){console.log('Installing packages...');require('child_process').execSync('npm install',{stdio:'inherit'})}\"",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.23.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
